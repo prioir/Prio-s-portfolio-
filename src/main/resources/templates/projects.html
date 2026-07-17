@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>My Projects</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+    <div class="container">
+
+        <a class="navbar-brand" href="/">Portfolio</a>
+
+        <div>
+
+            <a class="nav-link d-inline text-white me-3" href="/">Home</a>
+
+            <a class="nav-link d-inline text-white" href="/projects">Projects</a>
+
+        </div>
+
+    </div>
+
+</nav>
+
+<div class="container py-5">
+
+    <h1 class="text-center mb-5">My Projects</h1>
+
+    <div class="row g-4">
+
+        <!-- Project 1 -->
+
+        <div class="col-md-4">
+
+            <div class="card h-100">
+
+                <img src="https://placehold.co/600x350" class="card-img-top">
+
+                <div class="card-body">
+
+                    <h4>Portfolio Website</h4>
+
+                    <p>Responsive portfolio built using Spring Boot & Bootstrap.</p>
+
+                    <span class="badge bg-primary">Spring Boot</span>
+                    <span class="badge bg-dark">Bootstrap</span>
+
+                    <hr>
+
+                    <a href="https://github.com/prioir" target="_blank" class="btn btn-dark btn-sm">
+                        <i class="fab fa-github"></i> GitHub
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Project 2 -->
+
+        <div class="col-md-4">
+
+            <div class="card h-100">
+
+                <img src="https://placehold.co/600x350" class="card-img-top">
+
+                <div class="card-body">
+
+                    <h4>Student Management</h4>
+
+                    <p>Java application for student record management.</p>
+
+                    <span class="badge bg-success">Java</span>
+
+                    <hr>
+
+                    <a href="https://github.com/prioir" target="_blank" class="btn btn-dark btn-sm">
+                        GitHub
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Project 3 -->
+
+        <div class="col-md-4">
+
+            <div class="card h-100">
+
+                <img src="https://placehold.co/600x350" class="card-img-top">
+
+                <div class="card-body">
+
+                    <h4>Cyber Security Lab</h4>
+
+                    <p>Nmap, Burp Suite, OWASP Practice.</p>
+
+                    <span class="badge bg-danger">Cyber Security</span>
+
+                    <hr>
+
+                    <a href="https://github.com/prioir" target="_blank" class="btn btn-dark btn-sm">
+                        GitHub
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Project 4 -->
+
+        <div class="col-md-4">
+
+            <div class="card h-100">
+
+                <img src="https://placehold.co/600x350" class="card-img-top">
+
+                <div class="card-body">
+
+                    <h4>Calculator</h4>
+
+                    <p>Calculator using Java.</p>
+
+                    <span class="badge bg-warning text-dark">Java</span>
+
+                    <hr>
+
+                    <a href="https://github.com/prioir" target="_blank" class="btn btn-dark btn-sm">
+                        GitHub
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Project 5 -->
+
+        <div class="col-md-4">
+
+            <div class="card h-100">
+
+                <img src="https://placehold.co/600x350" class="card-img-top">
+
+                <div class="card-body">
+
+                    <h4>HTML Website</h4>
+
+                    <p>Responsive website using HTML & CSS.</p>
+
+                    <span class="badge bg-info">HTML</span>
+                    <span class="badge bg-secondary">CSS</span>
+
+                    <hr>
+
+                    <a href="https://github.com/prioir" target="_blank" class="btn btn-dark btn-sm">
+                        GitHub
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Project 6 -->
+
+        <div class="col-md-4">
+
+            <div class="card h-100">
+
+                <img src="https://placehold.co/600x350" class="card-img-top">
+
+                <div class="card-body">
+
+                    <h4>Future AI Project</h4>
+
+                    <p>Coming Soon...</p>
+
+                    <span class="badge bg-primary">AI</span>
+
+                    <hr>
+
+                    <a href="https://github.com/prioir" target="_blank" class="btn btn-dark btn-sm">
+                        GitHub
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+
+    © 2026 Md. Ibna Roufe Prio
+
+</footer>
+
+<!-- Scroll Top Button -->
+
+<button onclick="topFunction()" id="topBtn">
+
+    <i class="fas fa-arrow-up"></i>
+
+</button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+
+<script>
+
+    let mybutton=document.getElementById("topBtn");
+
+    window.onscroll=function(){
+
+        scrollFunction();
+
+    };
+
+    function scrollFunction(){
+
+        if(document.body.scrollTop>100 ||
+
+            document.documentElement.scrollTop>100){
+
+            mybutton.style.display="block";
+
+        }else{
+
+            mybutton.style.display="none";
+
+        }
+
+    }
+
+    function topFunction(){
+
+        document.body.scrollTop=0;
+
+        document.documentElement.scrollTop=0;
+
+    }
+
+</script>
+
+</body>
+
+</html>
